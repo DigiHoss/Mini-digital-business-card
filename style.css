@@ -1,0 +1,123 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-image: linear-gradient(135deg, #e0f7fa, #fce4ec);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  height: 100vh;
+  font-family: Montserrat, Cambria, Cochin, Georgia, Times, "Times New Roman",
+    serif;
+}
+
+.links-card {
+  background-color: #fff;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.1);
+  padding: 1.5rem 1rem;
+  border-radius: 16px;
+}
+
+.avatar {
+  max-width: 10rem;
+  width: auto;
+  background-color: #e0f7fa;
+  border-radius: 50%;
+  border: 3px solid #fff;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.15);
+  transition: transform 0.3s ease;
+
+  &:hover {
+    transform: scale(1.05);
+  }
+}
+
+.fullName {
+  margin: 16px auto;
+}
+
+p.tagline {
+  font-style: italic;
+}
+
+p.bio {
+  font-weight: 600;
+}
+
+p {
+  margin-bottom: 6px;
+  font-size: 1rem;
+  color: #555;
+}
+
+.links {
+  margin-top: 30px;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.links a {
+  align-self: center;
+  text-decoration: none;
+  color: #00796b;
+  background-color: #e0f7fa;
+  display: block;
+  padding: 0.5rem 1rem;
+  width: 70%;
+  max-width: 30rem;
+  font-weight: 600;
+  border-radius: 10px;
+  transition: transform 0.2s ease-in;
+
+  &:hover {
+    background-color: #b2ebf2;
+    color: #004d40;
+    transform: scale(1.02);
+  }
+
+  &:active {
+    background-color: #c0e4dc;
+  }
+}
+
+.links a i {
+  margin-right: 6px;
+}
+
+footer {
+  margin-top: 30px;
+  color: #575757;
+}
+
+footer p {
+  font-size: 0.8rem;
+}
+
+@media (max-width: 600px) {
+  .links-card {
+    position: fixed;
+    height: 100vh;
+    width: 100%;
+    border-radius: 0;
+    align-content: center;
+  }
+  .links a {
+    padding: 0.5rem 3rem;
+  }
+  footer {
+    position: absolute;
+    bottom: 10px;
+    display: flex;
+    justify-content: center;
+    width: 100%;
+        
+
+  }
+}
